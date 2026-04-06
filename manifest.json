@@ -1,0 +1,29 @@
+{
+  "name": "Aminul Islam | Quick Links",
+  "short_name": "Aminul Links",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4efe5",
+  "theme_color": "#0d3b2a",
+  "description": "Quick links page for Aminul Islam, Founder & CEO of todvob.",
+  "icons": [
+    {
+      "src": "./aminul.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./aminul.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./todvob-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
